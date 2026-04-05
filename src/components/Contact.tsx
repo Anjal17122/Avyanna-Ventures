@@ -54,8 +54,8 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4 className="font-semibold text-gray-900 mb-1">Email Us</h4>
-                  <p className="text-gray-600">contact@avyannaventures.com</p>
-                  <p className="text-gray-600">support@avyannaventures.com</p>
+                  <p className="text-gray-600">anjalsapkota09@gmail.com</p>
+                  <p className="text-gray-600">anjalsapkota09@gmail.com</p>
                 </div>
               </div>
 
@@ -65,8 +65,8 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4 className="font-semibold text-gray-900 mb-1">Call Us</h4>
-                  <p className="text-gray-600">+1 (555) 123-4567</p>
-                  <p className="text-gray-600">+1 (555) 987-6543</p>
+                  <p className="text-gray-600">+977 9863849266</p>
+                  <p className="text-gray-600">+977 9863849266</p>
                 </div>
               </div>
 
@@ -76,8 +76,10 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4 className="font-semibold text-gray-900 mb-1">Visit Us</h4>
-                  <p className="text-gray-600">123 Technology Drive</p>
-                  <p className="text-gray-600">Silicon Valley, CA 94025</p>
+                  <p className="text-gray-600">01, Neupane Gaun, Changunarayan </p>
+                  <p className="text-gray-600">Bhaktapur - 44800</p>
+                  <p className="text-gray-600">Nepal (NP)</p>
+
                 </div>
               </div>
             </div>

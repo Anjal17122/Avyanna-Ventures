@@ -43,7 +43,7 @@ export default function About() {
               </span>
             </h2>
             <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-              Avyanna Ventures is a premier IT services company dedicated to transforming businesses
+              Hepta Info Tech is a premier IT services company dedicated to transforming businesses
               through innovative technology solutions. With over 15 years of experience, we've helped
               hundreds of organizations navigate their digital transformation journey.
             </p>
